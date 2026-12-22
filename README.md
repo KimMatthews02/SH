@@ -180,6 +180,8 @@ Create a file named `index.html` in your preferred text editor and add the follo
    - This site is hosted on Azure Blob Storage.
    - The deployment name you entered.
 
+![ ](New folder/Lab1_Final_Update.png)
+
 #### Validation checklist
 
 - [ ] Resource Group was created successfully.
