@@ -93,6 +93,9 @@ flowchart LR
 
 **Purpose:** The Resource Group provides a logical boundary for organizing and managing the resources created for this lab.
 
+![Resource group review](images/03-rg-review.png)
+![Resource group created](images/04-rg-created.png)
+
 ### Phase 2: Create the Storage Account
 
 1. In the Azure Portal, search for **Storage accounts**.
