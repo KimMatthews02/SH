@@ -184,7 +184,7 @@ Create a file named `index.html` in your preferred text editor and add the follo
 ![index.html in $web](images/15-web-upload.png)
 
 ### Live website
-![Live website](images/16-live-site.png)
+![Live website](New folder/Lab1_Final_Update.png)
 
 #### Validation checklist
 
