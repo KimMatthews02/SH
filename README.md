@@ -291,5 +291,15 @@ Create the `images/` directory and add your own screenshots. The filenames above
 **Service Category:** Storage / PaaS / Static Website Hosting  
 **Lab Type:** Beginner Cloud Infrastructure Lab
 
+### Phase 1: Resource Group Creation
 
+![Resource Group](<New folder/Lab1_RG(3).png>)
+
+### Phase 2: Storage Account
+
+![Storage Account](<New folder/Lab1_Storage_Blob(5).png>)
+
+### Phase 3: Static Website Hosting
+
+![Static Website](<New folder/Lab1_Phase3_Static(3).png>)
 
