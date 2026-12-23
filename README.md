@@ -137,6 +137,10 @@ The endpoint will resemble:
 https://stlab01kimm.z13.web.core.windows.net/
 
 ```
+### Phase 3: Static Website Hosting
+
+![Static Website](<New folder/Lab1_Phase3_Static(3).png>)
+
 ### Phase 4: Create the Website
 
 Create a file named `index.html` in your preferred text editor and add the following HTML:
@@ -299,7 +303,4 @@ Create the `images/` directory and add your own screenshots. The filenames above
 
 
 
-### Phase 3: Static Website Hosting
-
-![Static Website](<New folder/Lab1_Phase3_Static(3).png>)
 
