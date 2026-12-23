@@ -185,9 +185,6 @@ Create a file named `index.html` in your preferred text editor and add the follo
 ### Website content
 ![Azure Static Website successfully deployed](<New folder/Lab1_Final_Update.png>)
 
-### Live website
-![Live website](New folder/Lab1_Final_Update.png)
-
 #### Validation checklist
 
 - [ ] Resource Group was created successfully.
