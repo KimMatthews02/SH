@@ -91,6 +91,9 @@ flowchart LR
 7. Select **Review + create**.
 8. After validation succeeds, select **Create**.
 
+ ![] (<New folder/Lab1_RG(4).png>)
+[ ](https://github.com/KimMatthews02/SH/blob/main/New%20folder/Lab1_RG(4).png)
+
 **Purpose:** The Resource Group provides a logical boundary for organizing and managing the resources created for this lab.
 
 ![Resource group review](images/03-rg-review.png)
