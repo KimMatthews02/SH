@@ -117,6 +117,7 @@ flowchart LR
 ### Phase 2: Storage Account
 
 ![Storage Account](<New folder/Lab1_Storage_Blob(5).png>)
+![Storage Account](<New folder/Lab1_Storage_Blob(7).png>)
 
 **Why Standard and LRS?** Standard performance and locally redundant storage are reasonable low-cost choices for a basic learning lab. LRS maintains copies within a single physical location in the primary region; it does not provide regional disaster recovery.
 
