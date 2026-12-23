@@ -290,3 +290,6 @@ Create the `images/` directory and add your own screenshots. The filenames above
 **Cloud Platform:** Microsoft Azure  
 **Service Category:** Storage / PaaS / Static Website Hosting  
 **Lab Type:** Beginner Cloud Infrastructure Lab
+
+
+
