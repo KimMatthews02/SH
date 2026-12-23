@@ -259,40 +259,12 @@ By completing this lab, I practiced:
 - Recognizing the security implications of publishing content publicly.
 - Reviewing basic cloud cost and resource lifecycle considerations.
 
-## Evidence and Screenshots
-
-Add screenshots to an `images/` directory in this repository and update the links below. Remove any screenshots that contain subscription IDs, tenant IDs, personal information, access keys, or other sensitive details.
-
-| Evidence | Screenshot |
-|---|---|
-| Resource Group created | `images/01-resource-group.png` |
-| Storage Account overview | `images/02-storage-account.png` |
-| Static website configuration and endpoint | `images/03-static-website-settings.png` |
-| `$web` container with `index.html` | `images/04-web-container.png` |
-| Website successfully loaded | `images/05-website-validation.png` |
-
-## Repository Structure
-
-```text
-azure-static-website-lab/
-├── README.md
-├── index.html
-└── images/
-    ├── 01-resource-group.png
-    ├── 02-storage-account.png
-    ├── 03-static-website-settings.png
-    ├── 04-web-container.png
-    └── 05-website-validation.png
-```
-
-Create the `images/` directory and add your own screenshots. The filenames above are suggested names.
-
 ## References
 
 - [Azure Storage static website hosting](https://learn.microsoft.com/azure/storage/blobs/storage-blob-static-website)
 - [Create a storage account](https://learn.microsoft.com/azure/storage/common/storage-account-create)
 - [Azure Blob Storage pricing](https://azure.microsoft.com/pricing/details/storage/blobs/)
-
+  
 ---
 
 **Project:** Azure Static Website Hosting with Blob Storage  
