@@ -98,9 +98,6 @@ flowchart LR
 
 **Purpose:** The Resource Group provides a logical boundary for organizing and managing the resources created for this lab.
 
-![Resource group review](images/03-rg-review.png)
-![Resource group created](images/04-rg-created.png)
-
 ### Phase 2: Create the Storage Account
 
 1. In the Azure Portal, search for **Storage accounts**.
@@ -116,6 +113,10 @@ flowchart LR
 5. Review the configuration and wait for validation to complete.
 6. Select **Create**.
 7. When deployment completes, select **Go to resource**.
+
+### Phase 2: Storage Account
+
+![Storage Account](<New folder/Lab1_Storage_Blob(5).png>)
 
 **Why Standard and LRS?** Standard performance and locally redundant storage are reasonable low-cost choices for a basic learning lab. LRS maintains copies within a single physical location in the primary region; it does not provide regional disaster recovery.
 
@@ -295,9 +296,7 @@ Create the `images/` directory and add your own screenshots. The filenames above
 **Lab Type:** Beginner Cloud Infrastructure Lab
 
 
-### Phase 2: Storage Account
 
-![Storage Account](<New folder/Lab1_Storage_Blob(5).png>)
 
 ### Phase 3: Static Website Hosting
 
