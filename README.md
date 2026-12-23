@@ -91,7 +91,10 @@ flowchart LR
 7. Select **Review + create**.
 8. After validation succeeds, select **Create**.
 
+### Phase 1: Resource Group Creation
 
+![Resource Group](<New folder/Lab1_RG(3).png>)
+![Resource Group](<New folder/Lab1_RG(4).png>)
 
 **Purpose:** The Resource Group provides a logical boundary for organizing and managing the resources created for this lab.
 
@@ -291,9 +294,6 @@ Create the `images/` directory and add your own screenshots. The filenames above
 **Service Category:** Storage / PaaS / Static Website Hosting  
 **Lab Type:** Beginner Cloud Infrastructure Lab
 
-### Phase 1: Resource Group Creation
-
-![Resource Group](<New folder/Lab1_RG(3).png>)
 
 ### Phase 2: Storage Account
 
