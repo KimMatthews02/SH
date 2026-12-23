@@ -131,15 +131,14 @@ flowchart LR
 6. Select **Save**.
 7. Copy the displayed **Primary endpoint** URL.
 
-The endpoint will resemble:
+Primary endpoint:
 
 ```text
 https://stlab01kimm.z13.web.core.windows.net/
 
 ```
-### Phase 3: Static Website Hosting
-
 ![Static Website](<New folder/Lab1_Phase3_Static(3).png>)
+
 
 ### Phase 4: Create the Website
 
@@ -181,6 +180,10 @@ Create a file named `index.html` in your preferred text editor and add the follo
 5. Browse to the local `index.html` file.
 6. Upload the file.
 7. Confirm that `index.html` appears in the `$web` container.
+
+![Azure Storage Account Containers](<New folder/Lab1_Upload(1).png>)
+![Azure Storage Account Containers](<New folder/Lab1_Upload(2).png>)
+
 
 **Purpose:** Azure Static Website Hosting serves website content from the `$web` container. The configured index document must be uploaded there for the root website URL to display the page.
 
