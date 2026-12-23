@@ -183,8 +183,7 @@ Create a file named `index.html` in your preferred text editor and add the follo
    - This site is hosted on Azure Blob Storage.
    - The deployment name you entered.
 ### Website content
-![Containers](images/14-containers.png)
-![index.html in $web](images/15-web-upload.png)
+![Azure Static Website successfully deployed](<New folder/Lab1_Final_Update.png>)
 
 ### Live website
 ![Live website](New folder/Lab1_Final_Update.png)
