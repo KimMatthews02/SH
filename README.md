@@ -1,5 +1,3 @@
-# SH
-# Static-website
 # Azure Static Website Hosting with Blob Storage
 
 ![Azure](https://img.shields.io/badge/Cloud-Microsoft%20Azure-0078D4?logo=microsoftazure&logoColor=white)
