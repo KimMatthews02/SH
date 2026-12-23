@@ -237,17 +237,17 @@ For a production website, evaluate requirements for a custom domain, TLS certifi
 
 ## Cost and Resource Cleanup
 
-This lab uses Standard performance and LRS to keep the configuration simple and economical. However, an Azure subscription may incur charges for stored data, operations, and data transfer. Free-tier eligibility and allowances vary. Review current pricing and your subscription's usage before deploying.
+This lab uses Standard performance and LRS to keep the configuration simple and economical. 
 
 When you no longer need the lab, delete the Resource Group to remove the resources created for it:
 
 1. In the Azure Portal, search for **Resource groups**.
-2. Open the lab Resource Group, such as `rg-lab01-yourname`.
+2. Open the lab Resource Group `rg-lab01-KimM`.
 3. Select **Delete resource group**.
 4. Enter the Resource Group name to confirm.
 5. Confirm deletion.
 
-**Warning:** Deleting a Resource Group deletes the resources inside it. Verify that it contains only resources you intend to remove.
+Deleting the Resource Group deleted the resources created inside this lab.  
 
 ## What I Learned
 
