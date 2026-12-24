@@ -64,7 +64,7 @@ flowchart LR
 
 ## Lab Configuration
 
-| Setting | Example |
+| Setting | Value used |
 |---|---|
 | Resource Group | rg-lab01-KimM |
 | Azure Region | `East US` |
@@ -73,7 +73,6 @@ flowchart LR
 | Redundancy | Locally-redundant storage (LRS) |
 | Static website hosting | Enabled |
 | Index document | `index.html` |
-| Error document | `404.html` (optional) |
 | Website content container | `$web` |
 
 ## Implementation
@@ -88,8 +87,6 @@ flowchart LR
 6. Select **East US** as the region.
 7. Select **Review + create**.
 8. After validation succeeds, select **Create**.
-
-### Phase 1: Resource Group Creation
 
 ![Resource Group](<New folder/Lab1_RG(3).png>)
 ![Resource Group](<New folder/Lab1_RG(4).png>)
@@ -111,8 +108,6 @@ flowchart LR
 5. Review the configuration and wait for validation to complete.
 6. Select **Create**.
 7. When deployment completes, select **Go to resource**.
-
-### Phase 2: Storage Account
 
 ![Storage Account](<New folder/Lab1_Storage_Blob(5).png>)
 ![Storage Account](<New folder/Lab1_Storage_Blob(7).png>)
@@ -245,7 +240,7 @@ When you no longer need the lab, delete the Resource Group to remove the resourc
 4. Enter the Resource Group name to confirm.
 5. Confirm deletion.
 
-Deleting the Resource Group deleted the resources created inside this lab.  
+Deleting the Resource Group will delete the resources created inside this lab. The site was removed after testing.
 
 ## What I Learned
 
